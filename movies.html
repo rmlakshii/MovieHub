@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Movies | MovieHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">Movie<span>Hub</span></h1>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="movies.html">Movies</a></li>
+                <li><a href="#all-movies">Explore</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="movies-page" id="all-movies">
+
+        <div class="movies-heading">
+            <h1>Explore Movies</h1>
+            <p>Discover your next favourite movie.</p>
+        </div>
+
+        <div class="movies-toolbar">
+            <input
+                type="text"
+                id="movieSearch"
+                placeholder="Search movies..."
+            >
+
+            <select id="genreFilter">
+                <option value="all">All Genres</option>
+                <option value="Sci-Fi">Sci-Fi</option>
+                <option value="Action">Action</option>
+                <option value="Adventure">Adventure</option>
+                <option value="Romance">Romance</option>
+            </select>
+
+            <select id="sortMovies">
+                <option value="default">Default Order</option>
+                <option value="az">Name: A-Z</option>
+                <option value="newest">Newest First</option>
+            </select>
+        </div>
+
+        <p id="movieCount" class="movie-count"></p>
+
+        <div id="movieList" class="movie-grid"></div>
+
+        <p id="noMovies" class="no-movies" hidden>
+            No movies found. Try another search.
+        </p>
+
+    </main>
+
+    <footer>
+        <p>© 2026 MovieHub. All Rights Reserved.</p>
+    </footer>
+
+    <script src="movies.js"></script>
+</body>
+</html>

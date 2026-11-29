@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieHub | Your Cinema Experience</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">Movie<span>Hub</span></h1>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#now-showing">Now Showing</a></li>
+                <li><a href="#upcoming">Upcoming</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h2>Your Next Movie Adventure Starts Here</h2>
+            <p>Discover movies, explore stories and enjoy the cinema experience.</p>
+            <a href="#now-showing" class="hero-btn">Explore Movies</a>
+        </div>
+    </section>
+
+    <main>
+        <section class="movie-section" id="now-showing">
+            <h2>Now Showing</h2>
+
+            <div class="search-container">
+                <input type="text" id="movieSearch" placeholder="Search movies or genres...">
+                <button id="searchButton">Search</button>
+            </div>
+
+            <div class="movie-controls">
+                <select id="genreFilter">
+                    <option value="all">All Genres</option>
+                    <option value="sci-fi">Sci-Fi</option>
+                    <option value="action">Action</option>
+                    <option value="adventure">Adventure</option>
+                    <option value="romance">Romance</option>
+                </select>
+
+                <select id="sortMovies">
+                    <option value="default">Default Order</option>
+                    <option value="az">Name: A-Z</option>
+                    <option value="newest">Newest First</option>
+                </select>
+            </div>
+
+            <div class="movie-grid" id="nowShowingMovies">
+
+                <div class="movie-card" data-genre="sci-fi" data-year="2014">
+                    <img src="https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg" alt="Interstellar">
+                    <div class="movie-info">
+                        <h3>Interstellar</h3>
+                        <p>Sci-Fi</p>
+                        <span>2014</span>
+                        <button class="details-btn">View Details</button>
+                    </div>
+                </div>
+
+                <div class="movie-card" data-genre="action" data-year="2010">
+                    <img src="https://image.tmdb.org/t/p/w500/oYuLEt3zVCKq57qu2F8dT7NIa6f.jpg" alt="Inception">
+                    <div class="movie-info">
+                        <h3>Inception</h3>
+                        <p>Action</p>
+                        <span>2010</span>
+                        <button class="details-btn">View Details</button>
+                    </div>
+                </div>
+
+                <div class="movie-card" data-genre="sci-fi" data-year="1999">
+                    <img src="https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg" alt="The Matrix">
+                    <div class="movie-info">
+                        <h3>The Matrix</h3>
+                        <p>Sci-Fi</p>
+                        <span>1999</span>
+                        <button class="details-btn">View Details</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="movie-section" id="upcoming">
+            <h2>Upcoming Movies</h2>
+
+            <div class="movie-grid" id="upcomingMovies">
+
+                <div class="movie-card" data-genre="adventure" data-year="2026">
+                    <img src="https://image.tmdb.org/t/p/w500/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg" alt="Avatar">
+                    <div class="movie-info">
+                        <h3>Avatar</h3>
+                        <p>Adventure</p>
+                        <span>2026</span>
+                        <button class="details-btn">View Details</button>
+                    </div>
+                </div>
+
+                <div class="movie-card" data-genre="romance" data-year="1997">
+                    <img src="https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg" alt="Titanic">
+                    <div class="movie-info">
+                        <h3>Titanic</h3>
+                        <p>Romance</p>
+                        <span>1997</span>
+                        <button class="details-btn">View Details</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 MovieHub. All Rights Reserved.</p>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
